@@ -16,7 +16,7 @@ timezone:
 
 title: Unknown # the main title
 
-tagline: "Be yourself" # it will display as the subtitle
+tagline: "What am I supossed to put here?" # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Hecker Red Team
@@ -98,7 +98,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: https://account.hackthebox.com/storage/users/4952bee6-6122-4cb8-89c8-2a2cd730fea0-avatar.png
+avatar: https://i.pinimg.com/736x/21/4a/3e/214a3e18a71f2d07c6fc27088f9f7483.jpg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
